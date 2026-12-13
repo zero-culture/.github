@@ -26,7 +26,7 @@ Our games lean on anime and pixel art, run from late-night Tokyo convenience sto
 <tr>
 <td width="46%"><img src="assets/hearthwold.png" alt="Hearthwold"></td>
 <td>
-<h3>Hearthwold</h3>
+<h3><a href="https://www.hearthwold.com" target="_blank">Hearthwold</a></h3>
 A medieval colony sim about the people who build a village. Lead a handful of settlers into wild country, raise halls and fields, keep the hearth fires lit through long winters and raids, and let the Chronicler write your village's story.
 <br><br>
 <sub><b>PC</b>&nbsp;&nbsp;·&nbsp;&nbsp;Colony sim&nbsp;&nbsp;·&nbsp;&nbsp;Pixel art&nbsp;&nbsp;·&nbsp;&nbsp;Built for modding&nbsp;&nbsp;·&nbsp;&nbsp;<i>In development</i></sub>
